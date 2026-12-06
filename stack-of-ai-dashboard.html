@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="ai-map-page-container">
+<div class="ai-map-page">
   <nav class="site-nav">
     <a class="logo" href="index.html">Mohita Ajmera.</a>
     <div class="nav-links">
@@ -16,202 +16,229 @@
       <a href="videos.html">Videos</a>
       <a href="projects.html">Projects</a>
       <a href="links.html">Links</a>
-      <a href="stack-of-ai-dashboard.html">AI Map</a>
     </div>
   </nav>
 
-  <main class="section" style="margin-top: 24px;">
-    <div class="ai-map-header">
-      <div>
-        <div class="eyebrow">A curated map of artificial intelligence</div>
-        <h2>Stack of AI</h2>
-        <div class="ai-map-subtitle">The AI intelligence dashboard</div>
-      </div>
-      <div class="ai-map-meta-right">
-        <div class="ai-map-date">Latest snapshot · 6 Dec 2026</div>
-      </div>
+  <header class="ai-map-header">
+    <div>
+      <div class="eyebrow">Quick AI Map</div>
+      <h1>Stack of AI</h1>
+      <div class="ai-map-subtitle">A curated snapshot of what actually moved in AI.</div>
     </div>
+    <div class="ai-map-date">Snapshot · 6 Dec 2026</div>
+  </header>
 
+  <main class="section">
     <div class="ai-map-overview">
       <article class="ai-map-panel">
         <div class="ai-map-label">The big picture</div>
-        <h3>Frontier labs converge on tiered agentic stacks</h3>
-        <p>OpenAI (GPT-6.2), Google (Gemini 4), and Anthropic (Claude Fable 5.2 / 5.5) all refreshed their lineups around 1M-token contexts, configurable reasoning effort, and long-horizon agent execution.</p>
+        <h2>Frontier labs standardize on tiered agentic stacks</h2>
+        <p>OpenAI, Google, and Anthropic now split releases into fast daily models and deep reasoning models built for long-horizon tasks.</p>
       </article>
       <article class="ai-map-panel">
         <div class="ai-map-label">What to watch</div>
-        <h3>Verification, security, and inference economics</h3>
-        <p>As frontier models run longer autonomous coding sessions and uncover real security flaws, sandboxing, real-world eval harnesses, and cost-per-finished-task are the real bottlenecks.</p>
+        <h2>Verification, cyber risk, and cost per finished task</h2>
+        <p>As models run longer autonomous loops, sandboxing, merge-grade evals, and inference efficiency matter more than raw benchmark scores.</p>
       </article>
     </div>
 
-    <div class="ai-map-block">
+    <section class="ai-map-block">
       <div class="ai-map-block-head">
-        <h3>01 / AI Landscape</h3>
+        <h2>01 / AI Landscape</h2>
         <span class="ai-map-note">Latest important developments</span>
       </div>
+
       <div class="ai-map-grid">
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">01</span><h4>Models</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">01</span><h3>Models</h3></div>
           <div class="ai-map-item">
-            <strong>November frontier wave (Claude Fable 5.2, GPT-6.2, Gemini 4 Neon)</strong> — Anthropic shipped Claude Fable 5.2 (Nov 9), OpenAI released GPT-6.2 Astra and Sol (Nov 17), and Google launched Gemini 4 Neon (Nov 18) between Carbon and Hydrogen.
-            <div class="ai-map-source">NOV 2026 · <a href="https://aiagent.nl/en/resources/claude-fable-5-2-vs-gpt-6-2-vs-gemini-4-neon" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">GPT-6.2 Astra &amp; Sol launch</span>
+            <p class="ai-map-item-desc">OpenAI split its flagship into Astra for hard engineering and Sol for fast daily coding and writing.</p>
+            <div class="ai-map-source">17 Nov 2026 · <a href="https://developers.openai.com/codex/whats-new/gpt-62-astra-sol" target="_blank" rel="noopener">OpenAI ↗</a></div>
           </div>
           <div class="ai-map-item">
-            <strong>Rapid sunsetting of 2025-era models</strong> — Claude Sonnet 4.5 retired Nov 30, Gemini 2.5 Pro/Flash rerouted Dec 1, and GPT-5/o3 shut down Dec 11, accelerating production migrations.
-            <div class="ai-map-source">DEC 2026 · <a href="https://www.erratums.com/blogs/ai-model-shutdowns-december-2026" target="_blank" rel="noopener">Source</a></div>
-          </div>
-        </article>
-
-        <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">02</span><h4>Architectures</h4></div>
-          <div class="ai-map-item">
-            <strong>Ultra-sparse MoE at trillion-parameter scale</strong> — Open flagships like Kimi K3.1 Pro and DeepSeek V4.1 Flash push sparse routing to cut serving cost per task while scaling model capacity.
-            <div class="ai-map-source">NOV 2026 · <a href="https://artificialanalysis.ai/models/comparisons/kimi-k3-1-pro-vs-deepseek-v4-1-flash-1017" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">Gemini 4 Neon &amp; Hydrogen roll out</span>
+            <p class="ai-map-item-desc">Google added Neon for cost-efficient deep reasoning and Hydrogen for fast, flat-priced 1M-context execution.</p>
+            <div class="ai-map-source">18 Nov 2026 · <a href="https://blog.google/intl/en-in/products/introducing-gemini-4-neon/" target="_blank" rel="noopener">Google Blog ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">03</span><h4>AI Agents</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">02</span><h3>Architectures</h3></div>
           <div class="ai-map-item">
-            <strong>Multi-agent swarms &amp; consumer task execution</strong> — Frontier agents now coordinate parallel sub-agents (e.g., Antigravity <code>/swarm</code> and long unattended audits in Claude Fable 5.2) while consumer task automation expands broadly.
-            <div class="ai-map-source">NOV 2026 · <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">Trillion-scale sparse &amp; hybrid backbones</span>
+            <p class="ai-map-item-desc">Qwen4-Max scales to a 2.4T backbone with native vision and 1M context, pushing sparse routing for efficiency.</p>
+            <div class="ai-map-source">15 Nov 2026 · <a href="https://qwen.ai/" target="_blank" rel="noopener">Qwen ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">04</span><h4>Coding AI</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">03</span><h3>AI Agents</h3></div>
           <div class="ai-map-item">
-            <strong>Hardened terminal &amp; repo-scale coding agents</strong> — Claude Code, Codex CLI (running GPT-6.2 Sol/Astra), and Devin CLI now compete on mergeable multi-file PRs, security audits, and stricter sandboxing.
-            <div class="ai-map-source">NOV 2026 · <a href="https://www.mayankpanchal.in/blog/gpt-6-2-vs-gemini-4-neon-vs-claude-fable-5-2" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">Multi-day autonomous sub-agent orchestration</span>
+            <p class="ai-map-item-desc">Claude Fable 5.2 coordinates hundreds of sub-agents to run unattended audits, verify results, and flag gaps.</p>
+            <div class="ai-map-source">9 Nov 2026 · <a href="https://www.anthropic.com/claude/fable" target="_blank" rel="noopener">Anthropic ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">05</span><h4>Multimodal AI</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">04</span><h3>Coding AI</h3></div>
           <div class="ai-map-item">
-            <strong>Synchronized audio-video &amp; real-time multimodal models</strong> — Gemini Omni Flash anchors real-time interactive video with synchronized audio, alongside new speech-to-speech and image generation tiers across major labs.
-            <div class="ai-map-source">NOV 2026 · <a href="https://deepmind.google/models/model-cards/genie-4/" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">Browser-enabled coding agents in VS Code</span>
+            <p class="ai-map-item-desc">GitHub Copilot added browser control and remote HTML previews so agents can test UI changes directly.</p>
+            <div class="ai-map-source">4 Dec 2026 · <a href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/" target="_blank" rel="noopener">GitHub Blog ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">06</span><h4>Open Models</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">05</span><h3>Multimodal AI</h3></div>
           <div class="ai-map-item">
-            <strong>Kimi K3.1 Pro &amp; DeepSeek V4.1 Flash narrow the gap</strong> — Kimi K3.1 Pro pushes open-weight intelligence scores higher while DeepSeek V4.1 Flash drives down cost-per-task to fractions of proprietary pricing.
-            <div class="ai-map-source">NOV 2026 · <a href="https://artificialanalysis.ai/models/comparisons/kimi-k3-1-pro-vs-deepseek-v4-1-flash-1017" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">Gemini 4 Live &amp; Live Translate</span>
+            <p class="ai-map-item-desc">Cuts audio latency by 3× with proactive video feeds and real-time speech translation across 70+ languages.</p>
+            <div class="ai-map-source">2 Dec 2026 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Google Blog ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">07</span><h4>Infrastructure</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">06</span><h3>Open Models</h3></div>
           <div class="ai-map-item">
-            <strong>NVIDIA Vera Rubin NVL72 &amp; Google TPU 8i</strong> — Next-gen inference silicon targets major cost-per-token drops: Google's TPU 8i claims 80% better inference perf/dollar with native TorchTPU, alongside A5X Vera Rubin clusters.
-            <div class="ai-map-source">2026 · <a href="https://cloud.google.com/blog/products/compute/ai-infrastructure-at-next26" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">Compact unified open image &amp; hybrid LLMs</span>
+            <p class="ai-map-item-desc">Qwen open-sourced Qwen-Image-2.1 (7B unified generation and editing) alongside hybrid Gated DeltaNet models.</p>
+            <div class="ai-map-source">2026 · <a href="https://qwen.ai/" target="_blank" rel="noopener">Qwen ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">08</span><h4>Robotics &amp; World Models</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">07</span><h3>Infrastructure</h3></div>
           <div class="ai-map-item">
-            <strong>Google DeepMind Genie 4 enters preview</strong> — Built on Gemini Omni Flash with Gemini reasoning for real-time 720p (up to 24 fps) interactive simulation and synchronized audio to test agents and robotics environments.
-            <div class="ai-map-source">18 NOV 2026 · <a href="https://deepmind.google/models/model-cards/genie-4/" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">Google TPU 8i &amp; NVIDIA Vera Rubin NVL72</span>
+            <p class="ai-map-item-desc">TPU 8i delivers 80% better inference perf/dollar with native PyTorch (TorchTPU), alongside Vera Rubin clusters.</p>
+            <div class="ai-map-source">2026 · <a href="https://cloud.google.com/blog/products/compute/ai-infrastructure-at-next26" target="_blank" rel="noopener">Google Cloud ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">09</span><h4>AI for Science</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">08</span><h3>Robotics &amp; World Models</h3></div>
           <div class="ai-map-item">
-            <strong>Dedicated biology models &amp; lab workbenches</strong> — OpenAI's GPT-Rosalind (and Rosalind Workbench) for trusted-access orgs and Anthropic's Claude Science workbench bring molecular viewers, NGS pipelines, and assay planning into AI workflows.
-            <div class="ai-map-source">NOV 2026 · <a href="https://intuitionlabs.ai/articles/claude-science-vs-gpt-rosalind-vs-isomorphic-labs" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">DeepMind Genie 4 enters preview</span>
+            <p class="ai-map-item-desc">Generates real-time 720p interactive worlds with synchronized audio for training and testing robotic agents.</p>
+            <div class="ai-map-source">18 Nov 2026 · <a href="https://deepmind.google/models/model-cards/genie-4/" target="_blank" rel="noopener">DeepMind ↗</a></div>
           </div>
         </article>
 
         <article class="ai-map-card">
-          <div class="ai-map-card-head"><span class="ai-map-num">10</span><h4>Safety &amp; Evaluation</h4></div>
+          <div class="ai-map-card-head"><span class="ai-map-num">09</span><h3>AI for Science</h3></div>
           <div class="ai-map-item">
-            <strong>Vetted high-capability tiers &amp; honesty benchmarks</strong> — Anthropic paired Fable 5.2 with Mythos 5.2 for vetted cybersecurity/life-sciences orgs, while independent evals highlight sharp gaps in factual hallucination rates across flagships.
-            <div class="ai-map-source">NOV 2026 · <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Source</a></div>
+            <span class="ai-map-item-title">OpenAI GPT-Rosalind &amp; Rosalind Workbench</span>
+            <p class="ai-map-item-desc">Connects a dedicated biology model to sequencing pipelines, protein variant analysis, and experiment planning.</p>
+            <div class="ai-map-source">Nov 2026 · <a href="https://openai.com/rosalind/" target="_blank" rel="noopener">OpenAI ↗</a></div>
+          </div>
+        </article>
+
+        <article class="ai-map-card">
+          <div class="ai-map-card-head"><span class="ai-map-num">10</span><h3>Safety &amp; Evaluation</h3></div>
+          <div class="ai-map-item">
+            <span class="ai-map-item-title">Critical cyber thresholds &amp; CoT monitoring</span>
+            <p class="ai-map-item-desc">GPT-6.2 hit Critical cybersecurity and High AI self-improvement tiers, prompting tighter vetting and runtime monitors.</p>
+            <div class="ai-map-source">17 Nov 2026 · <a href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol" target="_blank" rel="noopener">OpenAI Safety ↗</a></div>
           </div>
         </article>
       </div>
-    </div>
+    </section>
 
-    <div class="ai-map-block">
+    <section class="ai-map-block">
       <div class="ai-map-block-head">
-        <h3>02 / AI Products</h3>
+        <h2>02 / AI Products</h2>
         <span class="ai-map-note">What changed for users</span>
       </div>
       <div class="ai-map-list">
         <div class="ai-map-row">
-          <strong>ChatGPT</strong>
-          <div>Rolled out GPT-6.2 Astra and Sol across ChatGPT Work, API, and Codex on Nov 17, with GPT-6.2 Sol becoming the default for regular paid chat on Nov 23.
-            <div class="ai-map-source">NOV 2026 · <a href="https://aiagent.nl/en/resources/claude-fable-5-2-vs-gpt-6-2-vs-gemini-4-neon" target="_blank" rel="noopener">Source</a></div>
+          <div class="ai-map-row-key">ChatGPT</div>
+          <div>
+            <span class="ai-map-item-title">GPT-6.2 Astra &amp; Sol across Work, API, and Codex</span>
+            <p class="ai-map-item-desc">Brings stronger multi-file coding, tighter workplace alignment, and dedicated Codex workflows.</p>
+            <div class="ai-map-source">17 Nov 2026 · <a href="https://developers.openai.com/codex/whats-new/gpt-62-astra-sol" target="_blank" rel="noopener">OpenAI ↗</a></div>
           </div>
         </div>
         <div class="ai-map-row">
-          <strong>Claude</strong>
-          <div>Launched Claude Fable 5.2 (up to 30% faster and 20% cheaper than Fable 5.1) for deep technical work, while keeping Claude Opus 5.5 as the default recommendation for everyday coding.
-            <div class="ai-map-source">NOV 2026 · <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Source</a></div>
+          <div class="ai-map-row-key">Claude</div>
+          <div>
+            <span class="ai-map-item-title">Claude Fable 5.2 lowers cost and boosts speed</span>
+            <p class="ai-map-item-desc">Priced 20% below Fable 5.1 ($8/$40 per 1M tokens) and available inside Claude Code for hard engineering.</p>
+            <div class="ai-map-source">9 Nov 2026 · <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Anthropic ↗</a></div>
           </div>
         </div>
         <div class="ai-map-row">
-          <strong>Gemini</strong>
-          <div>Added Gemini 4 Neon (1M context, 32% lower task cost than Carbon) across the Gemini app, AI Studio, and API, positioning it between Carbon and Hydrogen.
-            <div class="ai-map-source">NOV 2026 · <a href="https://aiagent.nl/en/resources/claude-fable-5-2-vs-gpt-6-2-vs-gemini-4-neon" target="_blank" rel="noopener">Source</a></div>
+          <div class="ai-map-row-key">Gemini</div>
+          <div>
+            <span class="ai-map-item-title">Gemini 4 Hydrogen, Neon &amp; Live roll out</span>
+            <p class="ai-map-item-desc">Hydrogen powers fast everyday Search and app tasks, Neon handles deeper work, and Live cuts voice latency 3×.</p>
+            <div class="ai-map-source">2 Dec 2026 · <a href="https://blog.google/intl/en-in/products/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener">Google Blog ↗</a></div>
           </div>
         </div>
         <div class="ai-map-row">
-          <strong>Others</strong>
-          <div>OpenAI, Anthropic, and Google began retiring 2025-era API models (Claude Sonnet 4.5, Gemini 2.5, GPT-5/o3), and OpenAI ends new self-serve fine-tuning jobs on Dec 15.
-            <div class="ai-map-source">DEC 2026 · <a href="https://www.erratums.com/blogs/ai-model-shutdowns-december-2026" target="_blank" rel="noopener">Source</a></div>
+          <div class="ai-map-row-key">GitHub</div>
+          <div>
+            <span class="ai-map-item-title">Copilot agents gain browser control in VS Code</span>
+            <p class="ai-map-item-desc">Agents can open browsers, verify live UI changes, and preview remote HTML directly inside the editor.</p>
+            <div class="ai-map-source">4 Dec 2026 · <a href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/" target="_blank" rel="noopener">GitHub Blog ↗</a></div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="ai-map-block">
+    <section class="ai-map-block">
       <div class="ai-map-block-head">
-        <h3>03 / Research Radar</h3>
+        <h2>03 / Research Radar</h2>
         <span class="ai-map-note">High-signal technical work</span>
       </div>
       <div class="ai-map-list">
         <div class="ai-map-row">
           <span class="ai-map-tag">Paper</span>
-          <div><strong>ArchSpace (arXiv:2611.17332)</strong> — Introduces a standardized framework for recording, reviewing, and benchmarking LLM architecture proposals against shared scaling laws and reusable training recipes.
-            <div class="ai-map-source">12 NOV 2026 · <a href="https://arxiv.org/abs/2611.17332" target="_blank" rel="noopener">Paper</a></div>
+          <div>
+            <span class="ai-map-item-title">ArchSpace (arXiv:2611.17332)</span>
+            <p class="ai-map-item-desc">Standardizes how new LLM architectures are logged, reviewed, and benchmarked against shared scaling laws.</p>
+            <div class="ai-map-source">12 Nov 2026 · <a href="https://arxiv.org/abs/2611.17332" target="_blank" rel="noopener">arXiv ↗</a></div>
           </div>
         </div>
         <div class="ai-map-row">
-          <span class="ai-map-tag">Algorithm</span>
-          <div><strong>Reasoning-effort &amp; cost-per-task routing</strong> — Empirical benchmarks show controlling reasoning effort (and routing routine calls to Sol/Neon before escalating to Fable/Astra) moves total cost far more than headline per-token pricing.
-            <div class="ai-map-source">DEC 2026 · <a href="https://www.mayankpanchal.in/blog/gpt-6-2-vs-gemini-4-neon-vs-claude-fable-5-2" target="_blank" rel="noopener">Source</a></div>
+          <span class="ai-map-tag">Hardware</span>
+          <div>
+            <span class="ai-map-item-title">TPU 8i on-chip KV cache &amp; Boardfly topology</span>
+            <p class="ai-map-item-desc">Triples on-chip SRAM to hold larger KV caches on silicon and cuts pod network hops from 16 to 7.</p>
+            <div class="ai-map-source">2026 · <a href="https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive" target="_blank" rel="noopener">Google Cloud ↗</a></div>
           </div>
         </div>
         <div class="ai-map-row">
           <span class="ai-map-tag">Model</span>
-          <div><strong>Genie 4 interactive world model</strong> — Transformer-based multimodal system generating real-time 720p video (up to 24 fps) and synchronized audio from text, images, and live user controls.
-            <div class="ai-map-source">18 NOV 2026 · <a href="https://deepmind.google/models/model-cards/genie-4/" target="_blank" rel="noopener">Model Card</a></div>
+          <div>
+            <span class="ai-map-item-title">Genie 4 interactive world model</span>
+            <p class="ai-map-item-desc">Pairs Gemini Omni Flash with Gemini reasoning to stream 720p interactive video and audio at 24 fps.</p>
+            <div class="ai-map-source">18 Nov 2026 · <a href="https://deepmind.google/models/model-cards/genie-4/" target="_blank" rel="noopener">DeepMind ↗</a></div>
           </div>
         </div>
         <div class="ai-map-row">
-          <span class="ai-map-tag">Engineering</span>
-          <div><strong>VOXEL: 3D-Stacked AI Chip Architecture (MICRO '26)</strong> — Open-sources a modeling framework evaluating 3D-stacked chip architectures to ease memory bandwidth bottlenecks in LLM inference.
-            <div class="ai-map-source">NOV 2026 · <a href="https://arxiv.org/abs/2604.26821" target="_blank" rel="noopener">Paper</a></div>
+          <span class="ai-map-tag">Systems</span>
+          <div>
+            <span class="ai-map-item-title">VOXEL: 3D-Stacked AI Chips for LLM Inference</span>
+            <p class="ai-map-item-desc">Models 3D-stacked chip architectures to relieve memory-bandwidth bottlenecks during long-context decoding.</p>
+            <div class="ai-map-source">Sep 2026 · <a href="https://arxiv.org/abs/2604.26821" target="_blank" rel="noopener">arXiv ↗</a></div>
           </div>
         </div>
         <div class="ai-map-row">
           <span class="ai-map-tag">Benchmark</span>
-          <div><strong>FrontierCode 2.0 (Cognition)</strong> — Grades whether coding-agent patches are actually mergeable under maintainer standards; Claude Fable 5.2 leads at 49.1% (with GPT-6.2 Astra at 49.0% on FrontierCode-AA 2.0).
-            <div class="ai-map-source">NOV 2026 · <a href="https://cognition.com/blog/frontier-code-2.0" target="_blank" rel="noopener">Source</a></div>
+          <div>
+            <span class="ai-map-item-title">FrontierCode (Cognition)</span>
+            <p class="ai-map-item-desc">Grades coding agents on real maintainer mergeability—style, scope, and regression safety—not just unit tests.</p>
+            <div class="ai-map-source">2026 · <a href="https://cognition.com/blog/frontier-code" target="_blank" rel="noopener">Cognition ↗</a></div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="ai-map-block">
+    <section class="ai-map-block">
       <div class="ai-map-block-head">
-        <h3>04 / Concepts to Learn</h3>
+        <h2>04 / Concepts to Learn</h2>
         <span class="ai-map-note">Evergreen knowledge</span>
       </div>
       <div class="ai-map-concepts">
@@ -224,7 +251,7 @@
         <div class="ai-map-concept">Retrieval-augmented generation</div>
         <div class="ai-map-concept">Quantisation</div>
       </div>
-    </div>
+    </section>
   </main>
 
   <footer class="footer">
